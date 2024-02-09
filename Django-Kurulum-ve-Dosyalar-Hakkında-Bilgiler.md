@@ -1,4 +1,3 @@
-# arincblog_django
 Django ile ornek website yapimi icin olusturulan projedir.
 
 ## 1) PYTHON - DJANGO - SANAL ORTAM KURULUMU
